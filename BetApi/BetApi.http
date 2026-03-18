@@ -106,3 +106,36 @@ Accept: application/json
 DELETE {{BetApi_HostAddress}}/api/team/4
 Accept: application/json
 ###
+
+################ProjectType###################
+
+GET {{BetApi_HostAddress}}/api/projecttype
+Accept: application/json
+###
+
+GET {{BetApi_HostAddress}}/api/projecttype/1
+Accept: application/json
+###
+
+POST {{BetApi_HostAddress}}/api/projecttype
+Content-Type: application/json
+Accept: application/json
+
+{
+"name": "Mobile App"
+}
+###
+
+PUT {{BetApi_HostAddress}}/api/projecttype/4
+Content-Type: application/json
+Accept: application/json
+
+{
+"id": 4,
+"name": "Game App"
+}
+### 
+
+DELETE {{BetApi_HostAddress}}/api/projecttype/4
+Accept: application/json
+###

@@ -3,6 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using DevApi.Services.Dev;
 using DevApi.Services.Pro;
 using DevApi.Services.Teams;
+using DevApi.Services.ProType;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -22,6 +23,7 @@ builder.Services.AddDbContext<DevDbContext>(
 builder.Services.AddScoped<IDeveloperService, DeveloperService>();
 builder.Services.AddScoped<IProjectService, ProjectService>();
 builder.Services.AddScoped<ITeamService, TeamService>();
+builder.Services.AddScoped<IProTypeService, ProTypeService>();
 
 var app = builder.Build();
 

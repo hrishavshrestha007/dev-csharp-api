@@ -1,6 +1,5 @@
 using DevApi.Models;
 using DevApi.Services.Pro;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace DevApi.Controllers
