@@ -59,11 +59,12 @@ Accept: application/json
 }
 ###
 
-PUT {{BetApi_HostAddress}}/api/project/1
+PUT {{BetApi_HostAddress}}/api/project/7
 Content-Type: application/json
 Accept: application/json
+
 {
-"id": 6,
+"id": 7,
 "name": "Tour BNB",
 "projectTypeId": 2,
 "teamId": 3
@@ -72,3 +73,36 @@ Accept: application/json
 
 DELETE {{BetApi_HostAddress}}/api/project/6
 Accept: application/json
+###
+
+################Team###################
+GET {{BetApi_HostAddress}}/api/team
+Accept: application/json
+###
+
+GET {{BetApi_HostAddress}}/api/team/1
+Accept: application/json
+###
+
+POST {{BetApi_HostAddress}}/api/team
+Content-Type: application/json
+Accept: application/json
+
+{
+"name": "Team Alpha"
+}
+###
+
+PUT {{BetApi_HostAddress}}/api/team/4
+Content-Type: application/json
+Accept: application/json
+
+{
+"id": 4,
+"name": "Team Beta"
+}
+###
+
+DELETE {{BetApi_HostAddress}}/api/team/4
+Accept: application/json
+###
