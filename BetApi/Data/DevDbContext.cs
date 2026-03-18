@@ -7,7 +7,7 @@ namespace DevApi.Data
     public class DevDbContext : DbContext
     {
         public DbSet<Project> Projects { get; set; }
-        public DbSet<Developer> Developerss { get; set; }
+        public DbSet<Developer> Developers { get; set; }
         public DbSet<Role> Roles  { get; set; }
         public DbSet<Team> Teams   { get; set; }
         public DbSet<ProjectType> ProjectTypes   { get; set; }

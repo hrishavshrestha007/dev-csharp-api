@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "iAJ0JSss4gE=",
+  "dgSpecHash": "wG7S3X21lUc=",
   "success": true,
-  "projectFilePath": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/DevApi.csproj",
+  "projectFilePath": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/BetApi.csproj",
   "expectedPackageFiles": [
     "/Users/hrishavshrestha/.nuget/packages/azure.core/1.47.1/azure.core.1.47.1.nupkg.sha512",
     "/Users/hrishavshrestha/.nuget/packages/azure.identity/1.14.2/azure.identity.1.14.2.nupkg.sha512",

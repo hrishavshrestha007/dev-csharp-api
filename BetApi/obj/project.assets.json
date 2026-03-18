@@ -3127,9 +3127,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/DevApi.csproj",
-      "projectName": "DevApi",
-      "projectPath": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/DevApi.csproj",
+      "projectUniqueName": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/BetApi.csproj",
+      "projectName": "BetApi",
+      "projectPath": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/BetApi.csproj",
       "packagesPath": "/Users/hrishavshrestha/.nuget/packages/",
       "outputPath": "/Users/hrishavshrestha/Library/CloudStorage/OneDrive-NoroffEducationAS/BND/bed-ca-1-hrishavshrestha007/BetApi/obj/",
       "projectStyle": "PackageReference",

@@ -1,5 +1,7 @@
 using DevApi.Data;
 using Microsoft.EntityFrameworkCore;
+using DevApi.Services.Dev;
+using DevApi.Services.Pro;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,6 +17,9 @@ builder.Services.AddDbContext<DevDbContext>(
         builder.Configuration.GetConnectionString("DefaultConnection")
     )
 );
+
+builder.Services.AddScoped<IDeveloperService, DeveloperService>();
+builder.Services.AddScoped<IProjectService, ProjectService>();
 
 var app = builder.Build();
 

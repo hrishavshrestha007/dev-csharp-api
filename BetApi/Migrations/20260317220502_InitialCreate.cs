@@ -4,7 +4,7 @@
 
 #pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
 
-namespace DevApi.Migrations
+namespace BetApi.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration
@@ -52,7 +52,7 @@ namespace DevApi.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "Developerss",
+                name: "Developers",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
@@ -64,15 +64,15 @@ namespace DevApi.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Developerss", x => x.Id);
+                    table.PrimaryKey("PK_Developers", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_Developerss_Roles_RoleId",
+                        name: "FK_Developers_Roles_RoleId",
                         column: x => x.RoleId,
                         principalTable: "Roles",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
-                        name: "FK_Developerss_Teams_TeamId",
+                        name: "FK_Developers_Teams_TeamId",
                         column: x => x.TeamId,
                         principalTable: "Teams",
                         principalColumn: "Id",
@@ -137,7 +137,7 @@ namespace DevApi.Migrations
                 });
 
             migrationBuilder.InsertData(
-                table: "Developerss",
+                table: "Developers",
                 columns: new[] { "Id", "Firstname", "Lastname", "RoleId", "TeamId" },
                 values: new object[,]
                 {
@@ -159,13 +159,13 @@ namespace DevApi.Migrations
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_Developerss_RoleId",
-                table: "Developerss",
+                name: "IX_Developers_RoleId",
+                table: "Developers",
                 column: "RoleId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Developerss_TeamId",
-                table: "Developerss",
+                name: "IX_Developers_TeamId",
+                table: "Developers",
                 column: "TeamId");
 
             migrationBuilder.CreateIndex(
@@ -183,7 +183,7 @@ namespace DevApi.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "Developerss");
+                name: "Developers");
 
             migrationBuilder.DropTable(
                 name: "Projects");

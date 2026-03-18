@@ -1,6 +1,74 @@
 @BetApi_HostAddress = http://localhost:5045
 
-GET {{BetApi_HostAddress}}/weatherforecast/
+GET {{BetApi_HostAddress}}/api/dev
 Accept: application/json
 
 ###
+
+GET {{BetApi_HostAddress}}/api/dev/2
+Accept: application/json
+
+###
+
+POST {{BetApi_HostAddress}}/api/dev
+Content-Type: application/json
+Accept: application/json
+
+{
+  "firstname": "Alice",
+  "lastname": "Brown",
+  "roleId": 1,
+  "teamId": 1
+}
+###
+
+PUT {{BetApi_HostAddress}}/api/dev/2
+Content-Type: application/json
+Accept: application/json    
+
+{
+  "id": 2,
+  "firstname": "Ram",
+  "lastname": "Dev",
+  "roleId": 2,
+  "teamId": 3
+}
+###
+
+DELETE {{BetApi_HostAddress}}/api/dev/2
+Accept: application/json
+###
+
+##################Project###################
+GET {{BetApi_HostAddress}}/api/project
+Accept: application/json
+###
+
+GET {{BetApi_HostAddress}}/api/project/1
+Accept: application/json
+###
+
+POST {{BetApi_HostAddress}}/api/project
+Content-Type: application/json
+Accept: application/json
+
+{
+"name": "School Portal",
+"projectTypeId": 1,
+"teamId": 2
+}
+###
+
+PUT {{BetApi_HostAddress}}/api/project/1
+Content-Type: application/json
+Accept: application/json
+{
+"id": 6,
+"name": "Tour BNB",
+"projectTypeId": 2,
+"teamId": 3
+}
+###
+
+DELETE {{BetApi_HostAddress}}/api/project/6
+Accept: application/json

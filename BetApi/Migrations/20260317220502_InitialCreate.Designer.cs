@@ -8,10 +8,10 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace DevApi.Migrations
+namespace BetApi.Migrations
 {
     [DbContext(typeof(DevDbContext))]
-    [Migration("20260317114511_InitialCreate")]
+    [Migration("20260317220502_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -50,7 +50,7 @@ namespace DevApi.Migrations
 
                     b.HasIndex("TeamId");
 
-                    b.ToTable("Developerss");
+                    b.ToTable("Developers");
 
                     b.HasData(
                         new
