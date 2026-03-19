@@ -139,3 +139,36 @@ Accept: application/json
 DELETE {{BetApi_HostAddress}}/api/projecttype/4
 Accept: application/json
 ###
+
+################Role###################
+
+GET {{BetApi_HostAddress}}/api/roles
+Accept: application/json
+###
+
+GET {{BetApi_HostAddress}}/api/roles/1
+Accept: application/json
+###
+
+POST {{BetApi_HostAddress}}/api/roles
+Content-Type: application/json
+Accept: application/json
+
+{
+"name": "UX Designer"
+}
+###
+
+PUT {{BetApi_HostAddress}}/api/roles/5
+Content-Type: application/json
+Accept: application/json
+
+{
+"id": 5,
+"name": "QA Engineer"
+}
+###
+
+DELETE {{BetApi_HostAddress}}/api/roles/5
+Accept: application/json
+###

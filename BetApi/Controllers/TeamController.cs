@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace DevApi.Controllers
 {
-    [Route("api/team")]
+    [Route("api/teams")]
     [ApiController]
     public class TeamController : ControllerBase
     {

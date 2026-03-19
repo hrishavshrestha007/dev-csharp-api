@@ -4,6 +4,7 @@ using DevApi.Services.Dev;
 using DevApi.Services.Pro;
 using DevApi.Services.Teams;
 using DevApi.Services.ProType;
+using DevApi.Services.Roles;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -24,6 +25,7 @@ builder.Services.AddScoped<IDeveloperService, DeveloperService>();
 builder.Services.AddScoped<IProjectService, ProjectService>();
 builder.Services.AddScoped<ITeamService, TeamService>();
 builder.Services.AddScoped<IProTypeService, ProTypeService>();
+builder.Services.AddScoped<IRoleService, RoleService>();
 
 var app = builder.Build();
 

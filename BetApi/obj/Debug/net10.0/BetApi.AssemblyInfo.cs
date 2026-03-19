@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BetApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+118102c252b327bb8f59d30e4d185b00f5b3c087")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e68680ea1f6b6084fa16b61d6b50924df03bef3d")]
 [assembly: System.Reflection.AssemblyProductAttribute("BetApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BetApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
