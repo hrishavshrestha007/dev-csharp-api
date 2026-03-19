@@ -1,9 +1,9 @@
-using DevApi.Models;
-using DevApi.Services.Teams;
+using BetApi.Models;
+using BetApi.Services.Teams;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace DevApi.Controllers
+namespace BetApi.Controllers
 {
     [Route("api/teams")]
     [ApiController]

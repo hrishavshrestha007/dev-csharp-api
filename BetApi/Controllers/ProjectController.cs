@@ -1,8 +1,8 @@
-using DevApi.Models;
-using DevApi.Services.Pro;
+using BetApi.Models;
+using BetApi.Services.Pro;
 using Microsoft.AspNetCore.Mvc;
 
-namespace DevApi.Controllers
+namespace BetApi.Controllers
 {
     [Route("api/project")]
     [ApiController]

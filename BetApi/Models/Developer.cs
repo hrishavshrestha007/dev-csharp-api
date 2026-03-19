@@ -1,7 +1,7 @@
 using System;
 using Microsoft.AspNetCore.SignalR;
 
-namespace DevApi.Models
+namespace BetApi.Models
 {
     public class Developer
     {

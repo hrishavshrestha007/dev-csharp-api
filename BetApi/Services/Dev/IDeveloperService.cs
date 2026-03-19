@@ -1,8 +1,8 @@
 using System;
-using DevApi.Models;
-using DevApi.Services.Shared;
+using BetApi.Models;
+using BetApi.Services.Shared;
 
-namespace DevApi.Services.Dev
+namespace BetApi.Services.Dev
 {
     public interface IDeveloperService : ICrudService<Developer, int>
     {

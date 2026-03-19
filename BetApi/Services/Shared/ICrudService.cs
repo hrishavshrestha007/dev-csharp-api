@@ -1,6 +1,6 @@
 using System;
 
-namespace DevApi.Services.Shared
+namespace BetApi.Services.Shared
 {
     public interface ICrudService<T,ID>
     {

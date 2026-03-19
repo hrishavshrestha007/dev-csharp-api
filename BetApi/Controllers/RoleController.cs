@@ -1,9 +1,9 @@
-using DevApi.Models;
-using DevApi.Services.Roles;
+using BetApi.Models;
+using BetApi.Services.Roles;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace DevApi.Controllers
+namespace BetApi.Controllers
 {
     [Route("api/roles")]
     [ApiController]

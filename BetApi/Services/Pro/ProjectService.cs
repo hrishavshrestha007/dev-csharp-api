@@ -1,9 +1,9 @@
 using System;
-using DevApi.Data;
+using BetApi.Data;
 using Microsoft.EntityFrameworkCore;
-using DevApi.Models;
+using BetApi.Models;
 
-namespace DevApi.Services.Pro
+namespace BetApi.Services.Pro
 {
     public class ProjectService : IProjectService
     {

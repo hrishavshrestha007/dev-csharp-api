@@ -1,6 +1,6 @@
 using System;
 
-namespace DevApi.Models
+namespace BetApi.Models
 {
     public class Project
     {

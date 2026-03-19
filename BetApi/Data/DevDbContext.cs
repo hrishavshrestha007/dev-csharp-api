@@ -1,8 +1,8 @@
 using System;
-using DevApi.Models;
+using BetApi.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DevApi.Data
+namespace BetApi.Data
 {
     public class DevDbContext : DbContext
     {
@@ -11,6 +11,8 @@ namespace DevApi.Data
         public DbSet<Role> Roles  { get; set; }
         public DbSet<Team> Teams   { get; set; }
         public DbSet<ProjectType> ProjectTypes   { get; set; }
+        
+        public DbSet<User> Users { get; set; }
 
         public DevDbContext(DbContextOptions<DevDbContext> options) : base(options)
         {

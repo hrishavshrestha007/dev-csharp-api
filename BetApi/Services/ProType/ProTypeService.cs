@@ -1,10 +1,10 @@
 using System;
-using DevApi.Data;
-using DevApi.Models;
+using BetApi.Data;
+using BetApi.Models;
 using Microsoft.EntityFrameworkCore;
 
 
-namespace DevApi.Services.ProType
+namespace BetApi.Services.ProType
 {
     public class ProTypeService : IProTypeService
     {

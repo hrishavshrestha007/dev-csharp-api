@@ -1,9 +1,9 @@
 using System;
-using DevApi.Models;
+using BetApi.Models;
 using Microsoft.EntityFrameworkCore;
-using DevApi.Data;
+using BetApi.Data;
 
-namespace DevApi.Services.Roles
+namespace BetApi.Services.Roles
 {
     public class RoleService : IRoleService
     {

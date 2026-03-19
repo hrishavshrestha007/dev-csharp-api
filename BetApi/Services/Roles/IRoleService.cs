@@ -1,8 +1,8 @@
 using System;
-using DevApi.Models;
-using DevApi.Services.Shared;
+using BetApi.Models;
+using BetApi.Services.Shared;
 
-namespace DevApi.Services.Roles
+namespace BetApi.Services.Roles
 {
     public interface IRoleService : ICrudService<Role, int>
     {

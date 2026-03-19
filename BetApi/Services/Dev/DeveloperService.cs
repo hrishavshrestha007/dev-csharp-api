@@ -1,9 +1,9 @@
 using System;
-using DevApi.Data;
+using BetApi.Data;
 using Microsoft.EntityFrameworkCore;
-using DevApi.Models;
+using BetApi.Models;
 
-namespace DevApi.Services.Dev
+namespace BetApi.Services.Dev
 {
     public class DeveloperService : IDeveloperService
     {

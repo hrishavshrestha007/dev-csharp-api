@@ -159,7 +159,7 @@ Accept: application/json
 }
 ###
 
-PUT {{BetApi_HostAddress}}/api/roles/5
+PUT {{BetApi_HostAddress}}/api/roles/6
 Content-Type: application/json
 Accept: application/json
 
@@ -169,6 +169,28 @@ Accept: application/json
 }
 ###
 
-DELETE {{BetApi_HostAddress}}/api/roles/5
+DELETE {{BetApi_HostAddress}}/api/roles/6
 Accept: application/json
+###
+
+################Auth###################
+
+POST {{BetApi_HostAddress}}/api/auth/register
+Content-Type: application/json
+Accept: application/json
+
+{
+"username": "hrishav",
+"password": "password123"
+}
+###
+
+POST {{BetApi_HostAddress}}/api/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+"username": "hrishav",
+"password": "password123"
+}
 ###

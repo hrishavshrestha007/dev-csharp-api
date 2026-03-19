@@ -1,9 +1,9 @@
 using System;
-using DevApi.Data;
-using DevApi.Models;
+using BetApi.Data;
+using BetApi.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DevApi.Services.Teams
+namespace BetApi.Services.Teams
 {
     public class TeamService : ITeamService
     {
