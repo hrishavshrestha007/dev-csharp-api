@@ -1,4 +1,3 @@
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using BetApi.Services.Dev;
 using BetApi.Models;
@@ -20,7 +19,7 @@ namespace BetApi.Controllers
         /// <summary>
         /// Get all developers
         /// </summary>
-        /// <returns></returns>
+        /// <returns> Return 200 OK with a list of developers</returns>
         [HttpGet]
         [Produces("application/json")]
         [ProducesResponseType( typeof(IEnumerable<Developer>), StatusCodes.Status200OK)]
@@ -67,7 +66,7 @@ namespace BetApi.Controllers
         /// <summary>
         /// Update an existing developer        
         /// </summary>
-        /// <returns></returns>
+        /// <returns>The updated developer if found 200, or not found if not found</returns>
         
 
         [HttpPut("{id}")]
@@ -88,7 +87,7 @@ namespace BetApi.Controllers
         /// <summary>
         /// Delete a developer by ID
         /// </summary>
-        /// <returns></returns>
+        /// <returns> The deleted developer if found 200, or not found if not found</returns>
 
         [HttpDelete("{id}")]
         [Produces("application/json")]

@@ -1,5 +1,5 @@
 using System;
-
+using System.Text.Json.Serialization;
 namespace BetApi.Models
 {
     public class Project
@@ -11,8 +11,9 @@ namespace BetApi.Models
         public int ProjectTypeId { get; set; }
         public int TeamId { get; set; }
 
-
+        [JsonIgnore]
         public ProjectType? ProjectType { get; set;}
+        [JsonIgnore]
         public Team? Team { get; set;}
 
     }

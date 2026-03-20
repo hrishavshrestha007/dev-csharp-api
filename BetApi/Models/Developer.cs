@@ -1,4 +1,5 @@
 using System;
+using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.SignalR;
 
 namespace BetApi.Models
@@ -12,8 +13,9 @@ namespace BetApi.Models
         public int RoleId { get; set; }
         public int TeamId { get; set; }
 
-
+        [JsonIgnore]
         public Role? Role { get; set; }
+        [JsonIgnore]
         public Team? Team { get; set; }
         
     }

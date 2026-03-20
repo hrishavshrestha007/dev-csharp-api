@@ -28,7 +28,7 @@ builder.Services.AddSwaggerGen( options =>
     options.SwaggerDoc("v1", new OpenApiInfo
     {
         Version = "v1",
-        Title = "Developer API",
+        Title = "Dev API",
         Description = "An ASP.NET Core Web API for managing developers, projects, teams, and roles.",
         
     });
